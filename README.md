@@ -23,7 +23,7 @@ Aplicação web **full stack** desenvolvida em PHP e MySQL, inicialmente como at
 | Backend | PHP, arquitetura MVC e padrões DAO/DTO |
 | Banco de dados | MySQL e PDO |
 | Deploy | Vercel (runtime PHP comunitário) |
-| Banco na nuvem | Aiven for MySQL |
+| Banco na nuvem | TiDB Cloud Starter |
 | Versionamento | Git e GitHub |
 | Desenvolvimento e testes | XAMPP, MySQL Shell, Python e Selenium |
 
@@ -50,7 +50,7 @@ Navegador
 Vercel (PHP)
    ├─ Controllers → DAO / DTO → Views
    │                ↓
-   └───────── MySQL na Aiven (TLS)
+   └───────── TiDB Cloud (MySQL compatível, TLS)
 ```
 
 O GitHub armazena o código-fonte, e novos commits na branch `main` podem iniciar deploys automáticos na Vercel.
